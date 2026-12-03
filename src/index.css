@@ -1,0 +1,32 @@
+@import "tailwindcss" source(none);
+@config "../tailwind.config.js";
+@source "./";
+@source "../index.html";
+@theme inline {
+  --color-paper: var(--fundo);
+  --color-surface: var(--superficie);
+  --color-ink: var(--tinta);
+  --color-muted: var(--suave);
+  --color-accent: var(--acento);
+  --color-rule: var(--linha);
+  --color-soft: var(--tom);
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-serif: "PT Serif", "Cambria", Georgia, serif;
+}
+@layer base {
+  * { box-sizing: border-box; }
+  body { margin: 0; min-width: 280px; background: var(--fundo); color: var(--tinta); font-family: var(--font-sans); }
+  :focus-visible { outline: 3px solid #b55e2d; outline-offset: 3px; }
+  button:not(:disabled), select { cursor: pointer; }
+  button:disabled { cursor: default; opacity: .5; }
+  h1, h2, h3, p { overflow-wrap: break-word; }
+}
+:root {
+  --fundo: #f0f5f7;
+  --superficie: #fff;
+  --tinta: #1c3541;
+  --suave: #526873;
+  --acento: #14556b;
+  --linha: #c8d6da;
+  --tom: #def0f0;
+}
